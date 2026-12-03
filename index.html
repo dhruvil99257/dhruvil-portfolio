@@ -1,381 +1,459 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dhruvil Sheladiya | QA Analyst & Lead Generation Executive</title>
-  <meta name="description" content="Portfolio of Dhruvil Sheladiya — QA Analyst and Lead Generation Executive based in Ahmedabad, India." />
+  <title>Dhruvil Sheladiya | QA Engineer · AI-Powered Test Automation</title>
+  <meta name="description" content="Dhruvil Sheladiya — QA Engineer in Ahmedabad, India. Web and mobile testing, API testing, regression, Appium automation, Locust performance testing and AI-assisted QA workflows." />
   <meta name="author" content="Dhruvil Sheladiya" />
-  <meta property="og:title" content="Dhruvil Sheladiya | Portfolio" />
-  <meta property="og:description" content="QA testing, bug reporting, test cases, lead generation, outreach, and recruiter-friendly resumes." />
+  <link rel="canonical" href="https://dhruvil-portfolio-three.vercel.app/" />
+  <meta property="og:title" content="Dhruvil Sheladiya | QA Engineer · AI-Powered Test Automation" />
+  <meta property="og:description" content="I don't just test applications. I build smarter QA workflows." />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#0b0d14" />
+  <meta property="og:url" content="https://dhruvil-portfolio-three.vercel.app/" />
+  <meta property="og:image" content="https://dhruvil-portfolio-three.vercel.app/assets/dhruvil-profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#07080c" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080c'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' fill='%235b8cff' text-anchor='middle'%3EDS%3C/text%3E%3C/svg%3E" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dhruvil Sheladiya",
+    "jobTitle": "QA Engineer",
+    "worksFor": { "@type": "Organization", "name": "Ninez Tech" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressCountry": "IN" },
+    "url": "https://dhruvil-portfolio-three.vercel.app/",
+    "sameAs": [
+      "https://linkedin.com/in/dhruvil-sheladiya-68744237a",
+      "https://github.com/dhruvil99257"
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script>
+    document.documentElement.classList.add('js');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion-ok');
+  </script>
 </head>
 <body>
-  <div class="ambient ambient-gold" aria-hidden="true"></div>
-  <div class="ambient ambient-blue" aria-hidden="true"></div>
-  <div class="page-grid" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Dhruvil Sheladiya home">
-      <span class="brand-mark">D</span>
-      <span>Dhruvil <strong>Sheladiya</strong></span>
+    <a class="brand" href="#home" aria-label="Dhruvil Sheladiya — home">
+      <span class="brand-mark" aria-hidden="true">DS</span>
+      <span class="brand-text">Dhruvil Sheladiya</span>
     </a>
-
-    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
 
     <nav class="nav" id="siteNav" aria-label="Main navigation">
       <a href="#about">About</a>
-      <a href="#working-style">Working Style</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#resume">Resume</a>
+      <a href="#platform">Platform</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
 
     <div class="header-actions">
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">☀</button>
-      <a class="btn btn-primary btn-small" href="mailto:dhruvil20patel501@gmail.com?subject=Hiring%20Opportunity%20for%20Dhruvil">Hire Me <span>↗</span></a>
+      <a class="btn btn-primary btn-small" href="assets/Dhruvil_QA_Resume.pdf" download>Resume <span aria-hidden="true">↓</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main>
-    <section class="hero section-pad" id="home">
-      <div class="container">
-        <div class="availability reveal">
-          <span class="pulse-dot"></span>
-          Available for QA & Lead Generation roles · Ahmedabad, India
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <canvas class="hero-object" id="heroObject" aria-hidden="true"></canvas>
+
+      <div class="container hero-inner">
+        <p class="hero-status" data-hero-fade>
+          <span class="pulse-dot" aria-hidden="true"></span>
+          QA Engineer · Ahmedabad, India · Open to opportunities
+        </p>
+
+        <h1 class="hero-name" id="hero-title" aria-label="Dhruvil Sheladiya">
+          <span class="line" data-split aria-hidden="true">DHRUVIL</span>
+          <span class="line line-outline" data-split aria-hidden="true">SHELADIYA</span>
+        </h1>
+
+        <div class="hero-role" data-hero-fade>
+          <span class="role-main">QA Engineer</span>
+          <span class="role-sep" aria-hidden="true"></span>
+          <span class="role-sub">AI-Powered Test Automation</span>
         </div>
 
-        <div class="hero-content reveal">
-          <h1>Building <span>Quality-Driven</span><br />Digital Experiences.</h1>
+        <p class="hero-statement" data-hero-fade>
+          I don't just test applications.<br />
+          <strong>I build smarter QA workflows.</strong>
+        </p>
+
+        <div class="hero-actions" data-hero-fade>
+          <a class="btn btn-primary" href="#platform">Explore the QA Platform <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="assets/Dhruvil_QA_Resume.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About section">
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-pin">
+        <div class="container about-layout">
+          <div class="about-left">
+            <p class="kicker">01 / About</p>
+            <h2 class="about-title" id="about-title" aria-label="Beyond Manual Testing">
+              <span class="about-word">Beyond</span>
+              <span class="about-word">Manual</span>
+              <span class="about-word accent">Testing</span>
+            </h2>
+            <div class="about-intro">
+              <p>
+                I am a <strong>QA Engineer</strong> with <strong>1 year of professional experience</strong> in software testing,
+                working across web and mobile applications, API testing, regression testing, and AI-assisted test automation.
+              </p>
+              <p>
+                I am interested in building smarter QA systems that improve testing workflows and application reliability.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-right">
+            <ol class="principles" aria-label="How I approach quality">
+              <li class="principle"><span class="p-num">01</span><span class="p-text">Understand the product.</span></li>
+              <li class="principle"><span class="p-num">02</span><span class="p-text">Identify quality risks.</span></li>
+              <li class="principle"><span class="p-num">03</span><span class="p-text">Design intelligent testing workflows.</span></li>
+              <li class="principle"><span class="p-num">04</span><span class="p-text">Automate repetitive validation.</span></li>
+              <li class="principle"><span class="p-num">05</span><span class="p-text">Deliver reliable software.</span></li>
+            </ol>
+
+            <figure class="about-photo reveal">
+              <picture>
+                <source srcset="assets/dhruvil-profile.webp" type="image/webp" />
+                <img src="assets/dhruvil-profile.jpg" alt="Portrait of Dhruvil Sheladiya outdoors, wearing a white shirt and sunglasses" width="576" height="1024" loading="lazy" decoding="async" />
+              </picture>
+              <figcaption><span>Dhruvil Sheladiya</span><span>QA Engineer · Ahmedabad</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">02 / Technical Skills</p>
+          <h2 id="skills-title">A connected <span class="accent">quality toolkit.</span></h2>
+          <p class="section-sub">Hover or focus any skill to see how I use it.</p>
+        </header>
+
+        <div class="skill-map" id="skillMap">
+          <svg class="skill-links" id="skillLinks" aria-hidden="true"></svg>
+
+          <article class="skill-node" data-node="qa">
+            <header><span class="node-id">QA</span><h3>QA Testing</h3></header>
+            <ul>
+              <li tabindex="0" data-desc="Exploratory and scripted test execution with clear, reproducible defect reports.">Manual Testing</li>
+              <li tabindex="0" data-desc="Validating features against requirements and acceptance criteria.">Functional Testing</li>
+              <li tabindex="0" data-desc="Re-verifying existing behaviour after every change and release.">Regression Testing</li>
+              <li tabindex="0" data-desc="Quick build-health checks before deeper test cycles begin.">Smoke Testing</li>
+              <li tabindex="0" data-desc="Focused checks that a specific fix or change works as intended.">Sanity Testing</li>
+              <li tabindex="0" data-desc="Forms, navigation, responsive layouts and cross-browser behaviour.">Web Testing</li>
+              <li tabindex="0" data-desc="Android and iOS app flows, gestures, UI states and device behaviour.">Mobile Testing</li>
+            </ul>
+          </article>
+
+          <article class="skill-node" data-node="auto">
+            <header><span class="node-id">AU</span><h3>Automation</h3></header>
+            <ul>
+              <li tabindex="0" data-desc="Mobile UI automation workflows for Android apps.">Appium</li>
+              <li tabindex="0" data-desc="Writing and maintaining automation and utility scripts.">Python</li>
+              <li tabindex="0" data-desc="Using AI tools to draft test scripts from test cases, then reviewing and validating them.">AI-Assisted Test Automation</li>
+              <li tabindex="0" data-desc="Designing flows that recover from broken locators and UI changes.">Self-Healing Workflows</li>
+            </ul>
+          </article>
+
+          <article class="skill-node" data-node="api">
+            <header><span class="node-id">AP</span><h3>API &amp; Database</h3></header>
+            <ul>
+              <li tabindex="0" data-desc="Building request collections and checking responses.">Postman</li>
+              <li tabindex="0" data-desc="Validating status codes, payloads and error handling.">API Testing</li>
+              <li tabindex="0" data-desc="Querying data to verify what the application stores.">SQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-node" data-node="perf">
+            <header><span class="node-id">PF</span><h3>Performance</h3></header>
+            <ul>
+              <li tabindex="0" data-desc="Python-based load scenarios that simulate concurrent users.">Locust</li>
+              <li tabindex="0" data-desc="Observing how the system behaves under expected traffic.">Load Testing</li>
+              <li tabindex="0" data-desc="Tracking response times and failures to find bottlenecks.">Performance Testing</li>
+            </ul>
+          </article>
+
+          <article class="skill-node" data-node="tools">
+            <header><span class="node-id">TL</span><h3>Tools</h3></header>
+            <ul>
+              <li tabindex="0" data-desc="Emulators, device logs and app inspection for mobile testing.">Android Studio</li>
+              <li tabindex="0" data-desc="Editing scripts and automation code.">VS Code</li>
+              <li tabindex="0" data-desc="Issue tracking, including automated bug reporting.">Linear</li>
+              <li tabindex="0" data-desc="Defect tracking with reproduction steps and evidence.">Jira</li>
+              <li tabindex="0" data-desc="Version control for test scripts.">Git</li>
+              <li tabindex="0" data-desc="Hosting and sharing code repositories.">GitHub</li>
+            </ul>
+          </article>
+
+          <div class="skill-hub" data-node="hub" aria-hidden="true">
+            <span class="hub-core"></span>
+            <span class="hub-label">Quality Engineering</span>
+          </div>
+
+          <p class="skill-tip" id="skillTip" role="tooltip"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FLAGSHIP PLATFORM ============ -->
+    <section class="platform" id="platform" aria-labelledby="platform-title">
+      <div class="container">
+        <header class="section-head platform-head reveal">
+          <p class="kicker">03 / Flagship Project</p>
+          <h2 id="platform-title">Engineering <span class="accent">Intelligent QA</span></h2>
+          <p class="section-sub">An AI-assisted QA automation platform designed to bring multiple testing workflows into one centralized system.</p>
+        </header>
+      </div>
+
+      <div class="platform-stage" id="platformStage">
+        <div class="container platform-layout">
+          <div class="dash" id="dash" role="img" aria-label="Schematic of the QA automation platform dashboard showing ten modules">
+            <div class="dash-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="dash-url">qa-platform / <b id="dashCrumb">overview</b></span>
+            </div>
+            <div class="dash-body">
+              <ul class="dash-nav" id="dashNav"></ul>
+              <div class="dash-main" id="dashMain"></div>
+            </div>
+          </div>
+
+          <div class="module-copy" aria-live="polite">
+            <p class="module-count"><span id="modNum">01</span> / 10</p>
+            <h3 id="modTitle">AI-Assisted Test Script Generation</h3>
+            <p id="modDesc"></p>
+            <div class="module-progress" aria-hidden="true"><span id="modBar"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Static list: always present for screen readers, mobile & reduced motion -->
+      <div class="container">
+        <ol class="module-list" id="moduleList" aria-label="Platform modules"></ol>
+      </div>
+
+      <div class="container">
+        <div class="workflow reveal" aria-labelledby="workflow-title">
+          <h3 id="workflow-title" class="workflow-title">End-to-end workflow</h3>
+          <ol class="flow" id="flow">
+            <li>Test Cases</li>
+            <li>AI-Assisted Script Generation</li>
+            <li>Appium / Web Automation</li>
+            <li>Test Execution</li>
+            <li>Validation</li>
+            <li>Regression / Self-Healing</li>
+            <li>Bug Reporting</li>
+            <li>Linear Integration</li>
+          </ol>
+          <div class="flow-branch">
+            <span class="branch-line" aria-hidden="true"></span>
+            <p><b>Connected capability:</b> Locust performance testing → performance monitoring dashboard, running alongside the functional pipeline.</p>
+          </div>
+        </div>
+
+        <aside class="my-role reveal" aria-label="My role in this project">
+          <h3>My role</h3>
           <p>
-            QA Analyst and Lead Generation Executive focused on product quality, usability,
-            client communication, and business growth. I turn detail into dependable outcomes.
+            I designed the workflows, requirements, module concepts and validation processes for this platform.
+            AI coding tools assisted with implementation and script generation, and I reviewed and validated their output.
           </p>
-        </div>
-
-        <div class="hero-actions reveal">
-          <a class="btn btn-primary" href="assets/Dhruvil_QA_Resume.pdf" download>
-            <span>⇩</span> Download QA Resume
-          </a>
-          <a class="btn btn-outline" href="assets/Dhruvil_Lead_Generation_Resume.pdf" download>
-            <span>⇩</span> Download Lead Gen Resume
-          </a>
-          <a class="btn btn-ghost" href="https://linkedin.com/in/dhruvil-sheladiya-68744237a" target="_blank" rel="noopener noreferrer">
-            <span>in</span> View LinkedIn
-          </a>
-          <a class="btn btn-muted" href="#contact">
-            <span>✉</span> Contact Me
-          </a>
-        </div>
-
-        <div class="stats reveal" aria-label="Portfolio highlights">
-          <article class="stat-card"><strong>150+</strong><span>Test Cases Written</span></article>
-          <article class="stat-card"><strong>30+</strong><span>Test Cycles</span></article>
-          <article class="stat-card"><strong>200+</strong><span>Leads Qualified</span></article>
-          <article class="stat-card"><strong>95%</strong><span>Bug Detection Focus</span></article>
-        </div>
+          <ul class="tags">
+            <li>Workflow design</li><li>Requirements</li><li>Validation</li><li>Appium</li><li>Python</li><li>Locust</li><li>Linear</li>
+          </ul>
+        </aside>
       </div>
     </section>
 
-<section id="about" class="section-pad about-section">
-  <div class="container about-layout">
-    <span class="section-kicker reveal">01 — About</span>
-
-    <div class="section-title reveal">
-      <h2>A quiet force behind <span>reliable products.</span></h2>
-    </div>
-
-    <div class="about-profile-card reveal">
-      <div class="profile-image-wrap">
-        <img src="assets/dhruvil-profile.png" alt="Dhruvil Sheladiya profile photo">
-      </div>
-
-      <div class="profile-caption">
-        <span>QA Analyst · Lead Generation</span>
-        <h3>Dhruvil Sheladiya</h3>
-        <p>Ahmedabad, India</p>
-      </div>
-    </div>
-
-    <div class="section-copy about-copy reveal">
-      <p class="lead">
-        I’m <strong>Dhruvil Sheladiya</strong>, a QA Analyst and Lead Generation Executive based in
-        <strong>Ahmedabad, India</strong>. I blend two disciplines that share the same DNA —
-        attention to detail and clear communication.
-      </p>
-
-      <p>
-        On the QA side, I focus on manual, functional, UI and regression testing across web and mobile.
-        I write structured test cases, reproduce issues clearly, and report them through JIRA so
-        engineering teams can move fast without breaking user trust.
-      </p>
-
-      <p>
-        On the Lead Generation side, I run outreach on LinkedIn and Apollo, screen candidates for
-        US staffing roles, review resumes, and stay consistent with client follow-ups. My work is measured
-        in one thing — qualified conversations that turn into business.
-      </p>
-
-      <div class="mini-cards">
-        <span>Ahmedabad, India</span>
-        <span>QA + Lead Gen</span>
-        <span>Recruiter-friendly</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-    <section class="working section-pad" id="working-style">
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience section" id="experience" aria-labelledby="exp-title">
       <div class="container">
-        <div class="section-kicker reveal">02 — Working Style</div>
-        <div class="section-heading reveal">
-          <h2>How I actually work day-to-day.</h2>
-          <p>Six habits that shape my QA and outreach work. Simple to describe, hard to fake.</p>
-        </div>
-        <div class="work-grid reveal">
-          <article class="feature-card"><span class="icon">⌕</span><h3>Detail-oriented Testing</h3><p>I look where others skim. Edge cases, empty states, weird inputs — all covered.</p></article>
-          <article class="feature-card"><span class="icon">🐞</span><h3>Clear Bug Reporting</h3><p>Reproducible steps, expected vs actual, severity, and evidence — every time.</p></article>
-          <article class="feature-card"><span class="icon">ϟ</span><h3>Fast Learner</h3><p>New tool, new product, new domain — I ramp up quickly and stay productive.</p></article>
-          <article class="feature-card"><span class="icon">▱</span><h3>Client Communication</h3><p>Simple, respectful updates. No jargon, no missed context.</p></article>
-          <article class="feature-card"><span class="icon">♢</span><h3>Ownership Mindset</h3><p>If it ships with my name on it, quality is my responsibility — not someone else’s.</p></article>
-          <article class="feature-card"><span class="icon">◎</span><h3>Result-focused Work</h3><p>Every task ties back to a metric — defects prevented, leads qualified, revenue moved.</p></article>
-        </div>
-      </div>
-    </section>
+        <header class="section-head reveal">
+          <p class="kicker">04 / Experience</p>
+          <h2 id="exp-title">Where the work <span class="accent">happens.</span></h2>
+        </header>
 
-    <section class="projects section-pad" id="projects">
-      <div class="container">
-        <div class="section-kicker reveal">03 — Real-Time Projects</div>
-        <div class="section-heading reveal">
-          <h2>Case studies that show how I <span>deliver.</span></h2>
-        </div>
-        <div class="project-grid reveal">
-          <article class="project-card highlight">
-            <div class="card-top"><span class="icon">▯</span><span class="arrow">→</span></div>
-            <p class="eyebrow">QA Case Study</p>
-            <h3>Kliqshot QA Testing</h3>
-            <dl>
-              <dt>Problem</dt><dd>A social commerce app needed reliable release cycles across Android and iOS.</dd>
-              <dt>What I did</dt><dd>Wrote 120+ test cases, ran functional + regression suites per release, verified bug fixes.</dd>
-              <dt>Tools</dt><dd><span>JIRA</span><span>Android</span><span>iOS</span><span>Test Cases</span></dd>
-            </dl>
-            <p class="result">Reduced release-time defects by ~35% over 3 sprints.</p>
-          </article>
+        <div class="timeline" id="timeline">
+          <span class="timeline-track" aria-hidden="true"><span class="timeline-fill" id="timelineFill"></span></span>
 
-          <article class="project-card">
-            <div class="card-top"><span class="icon">◎</span><span class="arrow">↗</span></div>
-            <p class="eyebrow">Web QA</p>
-            <h3>Website Functional Testing</h3>
-            <dl>
-              <dt>Problem</dt><dd>A marketing website had recurring form and CTA failures on production.</dd>
-              <dt>What I did</dt><dd>Built a manual test plan covering forms, navigation, cross-browser and responsive checks.</dd>
-              <dt>Tools</dt><dd><span>Chrome DevTools</span><span>Manual Testing</span><span>Google Sheets</span></dd>
-            </dl>
-            <p class="result">Zero critical bugs post-launch for 2 consecutive releases.</p>
-          </article>
-
-          <article class="project-card">
-            <div class="card-top"><span class="icon">▤</span><span class="arrow">↗</span></div>
-            <p class="eyebrow">Process</p>
-            <h3>Bug Tracking & Reporting</h3>
-            <dl>
-              <dt>Problem</dt><dd>Team lacked a consistent bug reporting standard — fixes were slow.</dd>
-              <dt>What I did</dt><dd>Introduced a JIRA template with steps, severity, environment, and evidence attachments.</dd>
-              <dt>Tools</dt><dd><span>JIRA</span><span>Confluence</span><span>Loom</span></dd>
-            </dl>
-            <p class="result">Cut developer clarification time by ~40%.</p>
-          </article>
-
-          <article class="project-card">
-            <div class="card-top"><span class="icon">⌁</span><span class="arrow">↗</span></div>
-            <p class="eyebrow">Lead Gen</p>
-            <h3>Lead Generation Outreach System</h3>
-            <dl>
-              <dt>Problem</dt><dd>US staffing client needed a steady pipeline of qualified candidates.</dd>
-              <dt>What I did</dt><dd>Built LinkedIn + Apollo outreach flow, screened resumes, ran follow-ups and shortlists.</dd>
-              <dt>Tools</dt><dd><span>LinkedIn</span><span>Apollo</span><span>Excel</span><span>CRM</span></dd>
-            </dl>
-            <p class="result">200+ qualified leads and 25+ candidate placements supported.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="experience section-pad" id="experience">
-      <div class="container">
-        <div class="section-kicker reveal">04 — Experience</div>
-        <div class="section-heading reveal">
-          <h2>Two disciplines. <span>One standard.</span></h2>
-        </div>
-        <div class="timeline reveal">
-          <article class="timeline-card left">
-            <span>Current · 8 Months</span>
+          <article class="t-item t-primary reveal">
+            <span class="t-dot" aria-hidden="true"></span>
+            <div class="t-meta"><span>Present</span><span>~1 year</span></div>
             <h3>Quality Assurance Analyst</h3>
-            <p class="muted">Ninez Tech · Web & Mobile Testing</p>
-            <p>Manual testing, test case writing, bug reporting, regression checks, and release quality validation.</p>
+            <p class="t-org">Ninez Tech · Ahmedabad, India</p>
+            <ul class="t-list">
+              <li>Manual web and mobile testing</li>
+              <li>Functional and regression testing</li>
+              <li>API testing</li>
+              <li>Appium automation workflows</li>
+              <li>AI-assisted script generation and validation</li>
+              <li>Self-healing workflow design</li>
+              <li>Locust performance testing</li>
+              <li>Automated bug reporting</li>
+              <li>Linear integration</li>
+            </ul>
           </article>
-          <article class="timeline-card right">
-            <span>Current</span>
+
+          <article class="t-item t-secondary reveal">
+            <span class="t-dot" aria-hidden="true"></span>
+            <div class="t-meta"><span>Present</span></div>
             <h3>Business Development Executive</h3>
-            <p class="muted">Ninez Tech · IT Services / US Staffing</p>
-            <p>Lead generation, cold outreach, client requirement analysis, resume screening, and follow-ups.</p>
+            <p class="t-org">Ninez Tech · IT Services / US Staffing</p>
+            <p>Lead generation, outreach, client requirement analysis and resume screening.</p>
           </article>
-          <article class="timeline-card left">
-            <span>Dec 2025 — Jan 2026</span>
+
+          <article class="t-item t-secondary reveal">
+            <span class="t-dot" aria-hidden="true"></span>
+            <div class="t-meta"><span>Dec 2025 — Jan 2026</span></div>
             <h3>Sales Recruitment Trainee</h3>
-            <p class="muted">Vahlay Technology</p>
-            <p>Learned candidate sourcing, screening, cold outreach, objection handling, and KPI tracking.</p>
+            <p class="t-org">Vahlay Technology</p>
+            <p>Candidate sourcing, screening and outreach.</p>
           </article>
-        </div>
 
-        <div class="experience-panels reveal">
-          <article class="skill-panel">
-            <h3>♢ QA Experience</h3>
-            <div class="bar-row"><span>Manual Testing</span><strong>95%</strong><i style="--value:95%"></i></div>
-            <div class="bar-row"><span>Functional Testing</span><strong>92%</strong><i style="--value:92%"></i></div>
-            <div class="bar-row"><span>UI Testing</span><strong>88%</strong><i style="--value:88%"></i></div>
-            <div class="bar-row"><span>Regression Testing</span><strong>85%</strong><i style="--value:85%"></i></div>
-            <div class="bar-row"><span>Test Case Writing</span><strong>90%</strong><i style="--value:90%"></i></div>
-            <div class="bar-row"><span>Bug Reporting (JIRA)</span><strong>93%</strong><i style="--value:93%"></i></div>
-            <div class="bar-row"><span>Web Testing</span><strong>90%</strong><i style="--value:90%"></i></div>
-          </article>
-          <article class="skill-panel">
-            <h3>🤝 Lead Generation Experience</h3>
-            <div class="bar-row"><span>LinkedIn Outreach</span><strong>92%</strong><i style="--value:92%"></i></div>
-            <div class="bar-row"><span>Candidate Screening</span><strong>88%</strong><i style="--value:88%"></i></div>
-            <div class="bar-row"><span>Resume Review</span><strong>86%</strong><i style="--value:86%"></i></div>
-            <div class="bar-row"><span>Client Communication</span><strong>94%</strong><i style="--value:94%"></i></div>
-            <div class="bar-row"><span>Follow-ups</span><strong>90%</strong><i style="--value:90%"></i></div>
-            <div class="bar-row"><span>Lead Qualification</span><strong>88%</strong><i style="--value:88%"></i></div>
-            <div class="bar-row"><span>US Staffing Support</span><strong>85%</strong><i style="--value:85%"></i></div>
+          <article class="t-item t-secondary reveal">
+            <span class="t-dot" aria-hidden="true"></span>
+            <div class="t-meta"><span>2023 — 2027</span></div>
+            <h3>B.Tech, Computer Engineering</h3>
+            <p class="t-org">LJ University · Ahmedabad</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="skills section-pad" id="skills">
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects section" id="projects" aria-labelledby="projects-title">
       <div class="container">
-        <div class="section-kicker reveal">05 — Skills & Tools</div>
-        <div class="section-heading reveal">
-          <h2>A toolbelt built around <span>outcomes.</span></h2>
-        </div>
-        <div class="tool-grid reveal">
-          <article><span>▧</span><h3>JIRA</h3><p>Bug tracking & sprint hygiene</p></article>
-          <article><span>♢</span><h3>Manual Testing</h3><p>Structured test execution</p></article>
-          <article><span>▦</span><h3>Postman</h3><p>Basic API testing</p></article>
-          <article><span>▣</span><h3>Chrome DevTools</h3><p>UI debugging & inspection</p></article>
-          <article><span>▤</span><h3>Test Cases</h3><p>Coverage & clarity</p></article>
-          <article><span>✦</span><h3>Excel</h3><p>Trackers, pivots, reporting</p></article>
-          <article><span>▱</span><h3>Google Sheets</h3><p>Collab reports & dashboards</p></article>
-          <article><span>in</span><h3>LinkedIn</h3><p>Targeted outreach</p></article>
-          <article><span>🚀</span><h3>Apollo</h3><p>Prospecting & sequences</p></article>
-          <article><span>☷</span><h3>CRM</h3><p>Pipelines & follow-ups</p></article>
-        </div>
-      </div>
-    </section>
+        <header class="section-head reveal">
+          <p class="kicker">05 / Other Projects</p>
+          <h2 id="projects-title">Testing across <span class="accent">every layer.</span></h2>
+        </header>
 
-    <section class="certifications section-pad" id="certifications">
-      <div class="container">
-        <div class="section-kicker reveal">06 — Certifications</div>
-        <div class="section-heading reveal">
-          <h2>Continuously <span>leveling up.</span></h2>
-          <p>Certifications and programs that back my day-to-day work — from software fundamentals to modern full-stack development.</p>
-        </div>
-        <div class="cert-grid reveal">
-          <article class="cert-card"><span class="icon">▧</span><p>Program</p><h3>Full Stack Web Development</h3><small>MERN + Django</small><em>✓ Verified · Credential available on request</em></article>
-          <article class="cert-card"><span class="icon">✺</span><p>Professional Certificate</p><h3>IBM Machine Learning</h3><small>IBM · Coursera</small><em>✓ Verified · Credential available on request</em></article>
-          <article class="cert-card"><span class="icon">✺</span><p>Professional Certificate</p><h3>IBM JavaScript Backend</h3><small>IBM · Coursera</small><em>✓ Verified · Credential available on request</em></article>
-          <article class="cert-card"><span class="icon">▱</span><p>Course</p><h3>Inheritance & Data Structures in Java</h3><small>Coursera</small><em>✓ Verified · Credential available on request</em></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="quote-section section-pad">
-      <div class="container">
-        <figure class="quote-card reveal">
-          <span class="quote-mark">”</span>
-          <blockquote>
-            “Dhruvil is the kind of teammate every product needs — calm, precise, and relentless about quality. His bug reports read like a good story: you know exactly what happened and how to fix it.”
-          </blockquote>
-          <figcaption>
-            <span class="avatar-dot"></span>
-            <div><strong>Product Lead</strong><small>Web & Mobile Product Team</small></div>
-            <span class="stars">★★★★★</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="resume section-pad" id="resume">
-      <div class="container">
-        <div class="section-kicker reveal">07 — Resume</div>
-        <div class="section-heading reveal">
-          <h2>Two resumes. <span>One professional.</span></h2>
-          <p>Choose the resume that fits the role you’re hiring for.</p>
-        </div>
-        <div class="resume-grid reveal">
-          <article class="resume-card">
-            <span class="icon">▤</span>
-            <h3>QA Analyst Resume</h3>
-            <p>Manual, functional, UI, regression, bug reporting, JIRA, web & mobile testing.</p>
-            <a class="btn btn-primary" href="assets/Dhruvil_QA_Resume.pdf" download>⇩ Download</a>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <span class="p-index">01</span>
+            <h3>Mobile QA Automation</h3>
+            <p>Appium-based automation for Android app flows, plus functional and regression testing across Android and iOS releases, including the Kliqshot social commerce app.</p>
+            <ul class="tags"><li>Appium</li><li>Python</li><li>Android Studio</li><li>Regression</li></ul>
           </article>
-          <article class="resume-card">
-            <span class="icon">▤</span>
-            <h3>Lead Generation Resume</h3>
-            <p>LinkedIn outreach, candidate screening, US staffing, client follow-ups.</p>
-            <a class="btn btn-primary" href="assets/Dhruvil_Lead_Generation_Resume.pdf" download>⇩ Download</a>
+
+          <article class="project-card reveal">
+            <span class="p-index">02</span>
+            <h3>Web Application Testing</h3>
+            <p>Functional and UI testing of web applications, including a Campus Resource Management System (SaaS booking platform): workflows, forms, navigation and responsive behaviour.</p>
+            <ul class="tags"><li>Functional</li><li>UI</li><li>Cross-browser</li><li>Jira</li></ul>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="p-index">03</span>
+            <h3>API Testing</h3>
+            <p>Postman collections to validate endpoints, status codes, payloads and error handling, with SQL checks on the data behind them.</p>
+            <ul class="tags"><li>Postman</li><li>REST</li><li>SQL</li></ul>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="p-index">04</span>
+            <h3>Performance Testing</h3>
+            <p>Locust load scenarios that simulate concurrent users and track response times and failures, connected to a performance monitoring dashboard.</p>
+            <ul class="tags"><li>Locust</li><li>Load Testing</li><li>Monitoring</li></ul>
           </article>
         </div>
+
+        <div class="certs reveal" aria-labelledby="certs-title">
+          <h3 id="certs-title">Certifications</h3>
+          <ul>
+            <li><b>Full Stack Web Development</b><span>MERN + Django</span></li>
+            <li><b>IBM Machine Learning</b><span>IBM · Coursera</span></li>
+            <li><b>IBM JavaScript Backend</b><span>IBM · Coursera</span></li>
+            <li><b>Inheritance &amp; Data Structures in Java</b><span>Coursera</span></li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section class="contact section-pad" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-copy reveal">
-          <div class="section-kicker">08 — Contact</div>
-          <h2>Let’s make quality your <span>unfair advantage.</span></h2>
-          <p>Open to QA Analyst and Lead Generation roles. Reply time is usually within 24 hours.</p>
-          <div class="contact-links">
-            <a href="mailto:dhruvil20patel501@gmail.com"><span>✉</span> dhruvil20patel501@gmail.com <b>↗</b></a>
-            <a href="tel:+919925723541"><span>☏</span> +91 99257 23541 <b>↗</b></a>
-            <a href="https://linkedin.com/in/dhruvil-sheladiya-68744237a" target="_blank" rel="noopener noreferrer"><span>in</span> Connect on LinkedIn <b>↗</b></a>
-            <a href="https://github.com/dhruvil99257" target="_blank" rel="noopener noreferrer"><span>⌘</span> View GitHub <b>↗</b></a>
-            <a class="no-click"><span>⌖</span> Ahmedabad, India</a>
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <h2 class="closing reveal" id="contact-title">
+          Building quality.<br /><span class="accent">One test at a time.</span>
+        </h2>
+
+        <div class="contact-card reveal">
+          <div class="contact-id">
+            <p class="contact-name">Dhruvil Sheladiya</p>
+            <p class="contact-role">QA Engineer | AI-Powered Test Automation</p>
           </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="assets/Dhruvil_QA_Resume.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="https://linkedin.com/in/dhruvil-sheladiya-68744237a" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="https://github.com/dhruvil99257" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="mailto:dhruvil20patel501@gmail.com?subject=Hiring%20Opportunity%20for%20Dhruvil">Contact Me <span aria-hidden="true">✉</span></a>
+          </div>
+          <ul class="contact-lines">
+            <li><a href="mailto:dhruvil20patel501@gmail.com">dhruvil20patel501@gmail.com</a></li>
+            <li><a href="tel:+919925723541">+91 99257 23541</a></li>
+            <li>Ahmedabad, India</li>
+          </ul>
         </div>
 
-        <form class="contact-form reveal" id="contactForm">
-          <div class="form-row">
-            <label><span>Your name</span><input name="name" type="text" placeholder="Your name" required /></label>
-            <label><span>Your email</span><input name="email" type="email" placeholder="Your email" required /></label>
-          </div>
-          <label><span>Message</span><textarea name="message" rows="7" placeholder="What role are you hiring for?" required></textarea></label>
-          <button class="btn btn-primary" type="submit">✦ Send message</button>
-          <p>By sending, you agree that I may reply to your email.</p>
-        </form>
+        <details class="contact-form-wrap reveal">
+          <summary>Prefer a quick message? Write it here</summary>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <label><span>Your name</span><input name="name" type="text" autocomplete="name" required /></label>
+              <label><span>Your email</span><input name="email" type="email" autocomplete="email" required /></label>
+            </div>
+            <label><span>Message</span><textarea name="message" rows="5" placeholder="What role are you hiring for?" required></textarea></label>
+            <button class="btn btn-primary" type="submit">Send via email <span aria-hidden="true">→</span></button>
+            <p class="form-note">Opens your email app with the message filled in.</p>
+          </form>
+        </details>
+
+        <p class="alt-resume">Hiring for lead generation instead? <a href="assets/Dhruvil_Lead_Generation_Resume.pdf" download>Download the Lead Generation resume</a>.</p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year"></span> Dhruvil Sheladiya. Built for QA and Lead Generation opportunities.</p>
-      <a href="#top">Back to top ↑</a>
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Dhruvil Sheladiya · The engineering of quality.</p>
+      <a href="#home">Back to top ↑</a>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
   <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </body>
 </html>
