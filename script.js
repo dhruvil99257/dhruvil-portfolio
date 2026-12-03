@@ -403,7 +403,7 @@
 
     // Platform: pin and step through modules
     platformST = ScrollTrigger.create({
-      trigger: '#platformStage', start: 'top top', end: () => `+=${STATES.length * 55}%`,
+      trigger: '#platformStage', start: 'center center', end: () => `+=${STATES.length * 55}%`,
       pin: true, scrub: true, anticipatePin: 1,
       onUpdate: self => setModule(Math.floor(self.progress * STATES.length * 0.999))
     });
