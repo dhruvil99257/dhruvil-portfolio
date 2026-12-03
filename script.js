@@ -23,27 +23,27 @@
      and set `shot: 'assets/your-file.webp'`. It replaces the schematic. */
   const MODULES = [
     { key: 'gen', title: 'AI-Assisted Test Script Generation', short: 'Script Gen',
-      desc: 'Test cases go in; AI tools draft Appium and web automation scripts. I review, correct and validate every script before it joins the suite.', shot: '' },
+      desc: 'Converts test cases into Python Appium automation scripts. Each script is reviewed and validated, then reused in later runs without regenerating it.', shot: '' },
     { key: 'appium', title: 'Appium Mobile Automation', short: 'Appium',
-      desc: 'Automated Android flows driven by Appium: launch the app, navigate screens, enter data and assert the results.', shot: '' },
+      desc: 'Runs on connected Android devices and emulators managed through Android Studio, with scripts developed in VS Code.', shot: '' },
     { key: 'heal', title: 'AI-Assisted Self-Healing', short: 'Self-Healing',
-      desc: 'When a locator breaks after a UI change, the workflow proposes an alternative, re-runs the step and flags the change for human review.', shot: '' },
+      desc: 'Detects application UI changes and runs AI-assisted validation of previously generated scripts, so automation keeps working after UI updates.', shot: '' },
     { key: 'regress', title: 'Regression Testing', short: 'Regression',
-      desc: 'Re-runs the existing suite after each build so fixed bugs stay fixed and existing features keep working.', shot: '' },
+      desc: 'Reusable regression workflows for repeated runs, so fixed bugs stay fixed and critical flows stay protected.', shot: '' },
     { key: 'tap', title: 'UI & Tap Testing', short: 'UI & Tap',
-      desc: 'Checks layouts, element states and tap targets by simulating real user gestures on screen.', shot: '' },
-    { key: 'locust', title: 'Locust Performance Testing', short: 'Locust',
-      desc: 'Python-based Locust scenarios simulate concurrent users to show how the backend holds up under load.', shot: '' },
-    { key: 'monitor', title: 'Performance Monitoring Dashboard', short: 'Monitoring',
-      desc: 'Response times, failure rates and throughput from load runs, brought together in one view.', shot: '' },
-    { key: 'bug', title: 'Automated Bug Reporting', short: 'Bug Reports',
-      desc: 'Failed checks become structured bug reports with steps, expected vs actual results, environment details and evidence.', shot: '' },
-    { key: 'linear', title: 'Linear Integration', short: 'Linear',
-      desc: 'Reports are pushed straight into Linear, so issues land in the team\'s workflow without manual copying.', shot: '' },
+      desc: 'UI interaction and tap testing across the important screens of the app.', shot: '' },
     { key: 'web', title: 'Web QA Automation', short: 'Web QA',
-      desc: 'Browser automation for web flows (forms, navigation and functional checks) running alongside the mobile pipeline.', shot: '' }
+      desc: 'Playwright-based workflows that apply the same automated testing and validation to web applications.', shot: '' },
+    { key: 'locust', title: 'Locust Performance Testing', short: 'Locust',
+      desc: 'Locust load tests that check responsiveness and behaviour under different usage conditions.', shot: '' },
+    { key: 'monitor', title: 'Performance Monitoring Dashboard', short: 'Monitoring',
+      desc: 'Load-test results organized in one centralized performance dashboard.', shot: '' },
+    { key: 'bug', title: 'Automated Bug Reporting', short: 'Bug Reports',
+      desc: 'An automated defect-detection workflow that produces structured, multi-format bug reports.', shot: '' },
+    { key: 'linear', title: 'Linear Integration', short: 'Linear',
+      desc: 'Files verified issues to Linear as tickets and assigns them to the right person in one click.', shot: '' }
   ];
-  const OVERVIEW = { title: 'One centralized QA system', desc: 'Ten modules working together: from a written test case to an executed, validated and tracked result.' };
+  const OVERVIEW = { title: 'One centralized QA system', desc: 'Ten integrated modules for Android and web testing: from a written test case to an executed, validated and tracked result.' };
 
   const VIEWS = {
     gen: `<div class="row"><div class="panel"><span class="lbl">Test case</span><ul class="steps"><li>Open app &amp; log in</li><li>Add item to cart</li><li>Verify cart count</li></ul></div>
@@ -53,11 +53,11 @@
     <span class="s">"id"</span>, <span class="s">"add_btn"</span>).click()
   <span class="k">assert</span> cart_count() == <span class="s">1</span>
 <span class="c"># reviewed &amp; validated</span></div></div></div>
-      <div class="panel"><ul class="steps"><li class="ok">Parsed test case</li><li class="ok">Draft generated</li><li class="run">Manual review &amp; validation</li></ul></div>`,
+      <div class="panel"><ul class="steps"><li class="ok">Test case → Python Appium script</li><li class="ok">Reviewed &amp; validated</li><li class="run">Reused in later runs, no regeneration</li></ul></div>`,
     appium: `<div class="row"><div class="panel" style="flex:.8"><div class="phone"><span></span><span></span><span class="hl"></span><span></span><span></span></div></div>
-      <div class="panel"><span class="lbl">Session</span><ul class="steps"><li class="ok">Start Appium session</li><li class="ok">Launch app</li><li class="ok">Navigate to screen</li><li class="run">Enter test data</li><li>Assert result</li></ul></div></div>`,
-    heal: `<div class="panel diff"><span class="lbl">Locator change detected</span><div class="del">- find_element("id", "btn_submit")</div><div class="add">+ find_element("accessibility id", "Submit")</div></div>
-      <div class="panel"><ul class="steps"><li class="bad">Step failed: element not found</li><li class="ok">Alternative locator proposed</li><li class="ok">Step re-run passed</li><li class="warn">Flagged for human review</li></ul></div>`,
+      <div class="panel"><span class="lbl">Session</span><ul class="steps"><li class="ok">Device / emulator connected</li><li class="ok">Appium session started</li><li class="ok">Navigate to screen</li><li class="run">Enter test data</li><li>Assert result</li></ul></div></div>`,
+    heal: `<div class="panel diff"><span class="lbl">UI change detected · script maintenance</span><div class="del">- find_element("id", "btn_submit")</div><div class="add">+ find_element("accessibility id", "Submit")</div></div>
+      <div class="panel"><ul class="steps"><li class="bad">UI updated: step no longer matches</li><li class="run">AI-assisted validation of existing script</li><li class="ok">Script updated &amp; re-run</li><li class="warn">Reviewed before reuse</li></ul></div>`,
     regress: `<div class="panel"><span class="lbl">Suite run</span><div class="matrix">${Array.from({ length: 40 }, (_, i) => `<i class="${i === 13 ? 'f' : i === 27 ? 'h' : ''}"></i>`).join('')}</div></div>
       <div class="panel"><ul class="steps"><li class="ok">Passed</li><li class="bad">Failed → bug report</li><li class="run">Self-healed → review</li></ul></div>`,
     tap: `<div class="row"><div class="panel" style="flex:.8"><div class="phone"><span></span><span class="hl"></span><span></span><span></span><span></span><i class="tap" style="left:52px;top:44px"></i></div></div>
@@ -71,12 +71,15 @@
       <div class="panel"><span class="lbl">Simulated users</span><div class="bars">${[18, 30, 42, 55, 66, 78, 88, 96].map(h => `<i style="height:${h}%"></i>`).join('')}</div></div></div>`,
     monitor: `<div class="panel"><span class="lbl">Response time over a load run</span><svg class="spark" viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sparkGrad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5b8cff" stop-opacity=".35"/><stop offset="1" stop-color="#5b8cff" stop-opacity="0"/></linearGradient></defs><path class="area" d="M0 90 C30 86 50 80 80 78 S130 60 160 64 S210 40 240 46 S280 30 300 34 L300 110 L0 110Z"/><path d="M0 90 C30 86 50 80 80 78 S130 60 160 64 S210 40 240 46 S280 30 300 34"/></svg></div>
       <div class="row"><div class="panel"><span class="lbl">Response time</span><ul class="steps"><li class="run">Tracked</li></ul></div><div class="panel"><span class="lbl">Failures</span><ul class="steps"><li class="warn">Tracked</li></ul></div><div class="panel"><span class="lbl">Throughput</span><ul class="steps"><li class="ok">Tracked</li></ul></div></div>`,
-    bug: `<div class="panel ticket"><span class="lbl">Generated report · example layout</span><b>Cart count not updated after adding item</b><div class="meta"><span>Severity</span><span>Environment</span><span>Build</span></div>
-      <ul class="steps"><li>Steps to reproduce</li><li class="ok">Expected result</li><li class="bad">Actual result</li><li class="run">Screenshot &amp; logs attached</li></ul></div>`,
-    linear: `<div class="row"><div class="panel"><span class="lbl">Bug report</span><ul class="steps"><li class="ok">Structured</li><li class="ok">Evidence attached</li></ul></div><div class="panel"><span class="lbl">Linear</span><ul class="steps"><li class="ok">Issue created</li><li class="run">Assigned to team</li><li>Tracked to fix</li></ul></div></div>
-      <div class="panel"><span class="lbl">No manual copying</span><ul class="steps"><li class="ok">Failed test → report → Linear issue</li></ul></div>`,
-    web: `<div class="row"><div class="panel"><div class="browser"><div class="top"></div><div class="page"><span style="width:60%"></span><span class="hl"></span><span></span><span style="width:40%"></span></div></div></div>
-      <div class="panel"><span class="lbl">Web checks</span><ul class="steps"><li class="ok">Navigation</li><li class="ok">Form validation</li><li class="run">Functional flow</li><li>Responsive layout</li></ul></div></div>`,
+    bug: `<div class="panel ticket"><span class="lbl">Structured report · example layout</span><b>Defect title</b><div class="meta"><span>Priority</span><span>Severity</span><span>Environment</span><span>Multi-format export</span></div>
+      <ul class="steps"><li>Steps to reproduce</li><li class="ok">Expected result</li><li class="bad">Actual result</li><li class="run">Evidence attached</li></ul></div>`,
+    linear: `<div class="row"><div class="panel"><span class="lbl">Verified issue</span><ul class="steps"><li class="ok">Structured report</li><li class="ok">Verified</li></ul></div><div class="panel"><span class="lbl">Linear</span><ul class="steps"><li class="ok">Ticket filed</li><li class="ok">Assigned to the right person</li><li class="run">Tracked to fix</li></ul></div></div>
+      <div class="panel"><span class="lbl">One click</span><ul class="steps"><li class="ok">Verified issue → Linear ticket → owner</li></ul></div>`,
+    web: `<div class="panel"><div class="browser"><div class="top"></div><div class="page"><span style="width:60%"></span><span class="hl"></span><span style="width:40%"></span></div></div></div>
+      <div class="panel"><span class="lbl">Playwright</span><div class="code"><span class="k">await</span> page.goto(url)
+<span class="k">await</span> page.<span class="f">fill</span>(<span class="s">"#email"</span>, email)
+<span class="k">await</span> page.<span class="f">click</span>(<span class="s">"text=Submit"</span>)
+<span class="k">await</span> <span class="f">expect</span>(page).toHaveURL(next_url)</div></div>`,
     overview: `<div class="overview-grid">${MODULES.map(m => `<span>${m.short}</span>`).join('')}</div>
       <div class="panel"><ul class="steps"><li class="ok">Test cases → scripts → execution → validation</li><li class="ok">Regression &amp; self-healing</li><li class="ok">Bug reports → Linear</li><li class="run">Performance testing alongside</li></ul></div>`
   };
@@ -213,7 +216,7 @@
   const skillMap = $('#skillMap');
   const svg = $('#skillLinks');
   // Every category connects to the central "Quality Engineering" hub.
-  const LINK_NODES = ['qa', 'auto', 'api', 'perf', 'tools'];
+  const LINK_NODES = ['qa', 'auto', 'api', 'perf', 'proc', 'tools'];
   function buildLinks() {
     if (getComputedStyle(svg).display === 'none') return;
     const mapR = skillMap.getBoundingClientRect();
@@ -452,6 +455,58 @@
     scaleY: 1, ease: 'none',
     scrollTrigger: { trigger: '#timeline', start: 'top 70%', end: 'bottom 60%', scrub: true }
   });
+
+  // Section headings: words rise out of a mask
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const wrapWords = (text, accent) => text.split(/(\s+)/).map(t =>
+    t.trim() ? `<span class="w"><span class="wi${accent ? ' accent' : ''}">${esc(t)}</span></span>` : (t ? ' ' : '')).join('');
+  $$('[data-words]').forEach(el => {
+    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
+    el.innerHTML = [...el.childNodes].map(n => {
+      if (n.nodeType === 3) return wrapWords(n.textContent, false);
+      if (n.tagName === 'BR') return '<br />';
+      return wrapWords(n.textContent, n.classList.contains('accent'));
+    }).join('');
+    gsap.from($$('.wi', el), {
+      yPercent: 110, rotate: 4, duration: 1.1, stagger: 0.07, ease: 'expo.out',
+      scrollTrigger: { trigger: el, start: 'top 88%' }
+    });
+  });
+
+  // Count-up numbers (real figures only, from the resume)
+  $$('[data-count]').forEach(el => {
+    const end = Number(el.dataset.count), pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+    const fmt = v => `${pre}${Math.round(v).toLocaleString('en-US')}${suf}`;
+    const obj = { v: 0 };
+    el.textContent = fmt(0);
+    ScrollTrigger.create({
+      trigger: el, start: 'top 90%', once: true,
+      onEnter: () => gsap.to(obj, { v: end, duration: end > 500 ? 2.2 : 1.6, ease: 'power3.out', onUpdate: () => { el.textContent = fmt(obj.v); } })
+    });
+  });
+
+  // Impact band: staggered entrance + accent line
+  gsap.from('.stat', { y: 40, opacity: 0, duration: 1, stagger: 0.12, ease: 'power3.out', scrollTrigger: { trigger: '.stats', start: 'top 85%' } });
+  ScrollTrigger.batch('.stat', { start: 'top 85%', once: true, onEnter: els => els.forEach((e, i) => setTimeout(() => e.classList.add('lit'), 200 + i * 150)) });
+
+  // Defect portfolio bar fills to the real ratio (112 / 188)
+  ScrollTrigger.create({ trigger: '.pf-chart', start: 'top 80%', once: true, onEnter: () => $('.pf-chart').classList.add('lit') });
+
+  // Experience metric cards pop in
+  gsap.utils.toArray('.t-metrics').forEach(m => gsap.from(m.children, {
+    scale: 0.9, opacity: 0, duration: 0.8, stagger: 0.12, ease: 'back.out(1.6)', scrollTrigger: { trigger: m, start: 'top 85%' }
+  }));
+
+  // Magnetic buttons (fine pointers only)
+  if (finePointer) {
+    $$('.magnetic').forEach(btn => {
+      btn.addEventListener('pointermove', e => {
+        const r = btn.getBoundingClientRect();
+        gsap.to(btn, { x: (e.clientX - r.left - r.width / 2) * 0.25, y: (e.clientY - r.top - r.height / 2) * 0.35, duration: 0.4, ease: 'power3.out', overwrite: 'auto' });
+      });
+      btn.addEventListener('pointerleave', () => gsap.to(btn, { x: 0, y: 0, duration: 0.8, ease: 'elastic.out(1, 0.4)', overwrite: 'auto' }));
+    });
+  }
 
   // Recalculate positions once web fonts settle
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { buildLinks(); ScrollTrigger.refresh(); });
