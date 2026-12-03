@@ -104,14 +104,16 @@
 
   const menuBtn = $('#menuBtn');
   const nav = $('#siteNav');
-  const closeMenu = () => { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.setAttribute('aria-label', 'Open navigation'); };
+  const closeMenu = () => { nav.classList.remove('open'); document.body.classList.remove('menu-open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.setAttribute('aria-label', 'Open navigation'); };
   menuBtn.addEventListener('click', () => {
     const open = nav.classList.toggle('open');
+    document.body.classList.toggle('menu-open', open);
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
   });
   $$('a', nav).forEach(a => a.addEventListener('click', closeMenu));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+  window.matchMedia('(min-width: 1081px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
 
   const navLinks = $$('.nav a');
   const activeObs = new IntersectionObserver(entries => {
@@ -383,9 +385,9 @@
     });
   }
 
-  // Hero scroll-out
+  // Hero scroll-out: gentle drift only. No opacity fade, so the CTAs never look disabled.
   gsap.to('.hero-inner', {
-    yPercent: -18, opacity: 0, ease: 'none',
+    yPercent: -10, ease: 'none',
     scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
   });
   gsap.to('.hero-object', {

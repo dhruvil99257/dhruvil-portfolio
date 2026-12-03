@@ -693,3 +693,36 @@ p { margin: 0; }
 /* GSAP owns transforms on magnetic buttons */
 .btn.magnetic { transition-property: background, border-color, box-shadow; }
 .btn.magnetic:hover { transform: none; }
+
+/* =========================================================
+   Audit fixes (responsive polish)
+   ========================================================= */
+/* Tablet: 2-column skill map, no hub lines (they need the wide layout) */
+@media (max-width: 1080px) and (min-width: 761px) {
+  .skill-map { grid-template-columns: 1fr 1fr; grid-template-areas: "qa au" "qa api" "perf proc" "tools tools"; gap: 16px; }
+  .skill-links, .skill-hub { display: none; }
+}
+
+/* Mobile menu covers the full screen and scrolls if needed */
+@media (max-width: 1080px) {
+  .nav { inset: var(--header-h) 0 0 0; overflow-y: auto; align-content: start; justify-content: flex-start; }
+  body.menu-open { overflow: hidden; }
+}
+
+/* Minimum readable sizes on small screens */
+@media (max-width: 1080px) {
+  .dash-nav button i, .about-photo figcaption span:last-child, .lbl, .view-head .chip, .overview-grid span { font-size: 11px; }
+  .about-photo figcaption { font-size: 13px; }
+}
+
+/* Very small phones: give experience content more width */
+@media (max-width: 480px) {
+  .timeline { padding-left: 24px; }
+  .timeline-track { left: 2px; }
+  .t-dot { left: -27px; }
+  .t-secondary .t-dot { left: -25px; }
+  .t-item, .t-primary { padding: 22px 18px; }
+  .t-primary h3 { font-size: 24px; }
+  .project-feature, .project-card { padding: 22px 18px; }
+  .contact-card { padding: 22px 18px; }
+}
