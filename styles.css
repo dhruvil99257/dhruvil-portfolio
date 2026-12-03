@@ -220,8 +220,9 @@ p { margin: 0; }
 .js.motion-ok .hero-name .char { transform: translateY(105%); }
 
 /* ---------- About ---------- */
-.about { position: relative; background: linear-gradient(var(--bg), var(--bg-2)); }
-.about-pin { padding: clamp(96px, 12vw, 140px) 0; }
+.about { position: relative; background: var(--bg); }
+.about-pin { padding: clamp(96px, 12vw, 140px) 0 clamp(32px, 4vw, 48px); }
+.skills.section { padding-top: clamp(32px, 4vw, 48px); }
 .about-layout { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: center; }
 
 .about-title { font-size: clamp(52px, min(8vw, 13vh), 116px); font-weight: 800; line-height: .9; letter-spacing: -0.04em; display: flex; flex-direction: column; }
