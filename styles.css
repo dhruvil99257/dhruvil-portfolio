@@ -221,7 +221,7 @@ p { margin: 0; }
 
 /* ---------- About ---------- */
 .about { position: relative; background: linear-gradient(var(--bg), var(--bg-2)); }
-.about-pin { min-height: 100svh; display: flex; align-items: center; padding: clamp(96px, 12vw, 140px) 0; }
+.about-pin { padding: clamp(96px, 12vw, 140px) 0; }
 .about-layout { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: center; }
 
 .about-title { font-size: clamp(52px, min(8vw, 13vh), 116px); font-weight: 800; line-height: .9; letter-spacing: -0.04em; display: flex; flex-direction: column; }
@@ -238,9 +238,6 @@ p { margin: 0; }
   transition: color .5s, opacity .5s;
 }
 .p-num { font: 500 12px/1 var(--font-mono); color: var(--accent); letter-spacing: .08em; }
-.js.motion-ok .about .principle { color: var(--dim); }
-.js.motion-ok .about .principle.on { color: var(--text); }
-.principle.on .p-num { text-shadow: 0 0 18px var(--glow); }
 
 .about-photo { margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--surface); position: relative; }
 .about-photo img { width: 100%; height: auto; aspect-ratio: 3/4.2; object-fit: cover; object-position: center 62%; filter: grayscale(.35) contrast(1.05); }

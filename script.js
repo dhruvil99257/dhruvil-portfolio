@@ -352,7 +352,6 @@
      ========================================================= */
   if (!hasGSAP || !motion) {
     // static fallbacks
-    $$('.principle').forEach(p => p.classList.add('on'));
     $$('.flow li').forEach(li => li.classList.add('lit'));
     return;
   }
@@ -392,22 +391,9 @@
   });
 
   const mm = gsap.matchMedia();
-  const principles = $$('.principle');
-  const lightPrinciples = n => principles.forEach((p, k) => p.classList.toggle('on', k < n));
 
   /* ---- Desktop: pinned storytelling ---- */
   mm.add('(min-width: 1081px)', () => {
-    // About: pin and progressively light the five statements
-    const aboutTl = gsap.timeline({
-      scrollTrigger: {
-        trigger: '.about-pin', start: 'top top', end: '+=140%', pin: true, scrub: 0.6,
-        onUpdate: self => lightPrinciples(Math.min(5, Math.floor(self.progress * 5.6)))
-      }
-    });
-    aboutTl
-      .fromTo('.about-word', { xPercent: (i) => [-6, 4, -2][i] }, { xPercent: (i) => [4, -4, 6][i], ease: 'none', duration: 1 }, 0)
-      .fromTo('.about-photo', { y: 60 }, { y: -40, ease: 'none', duration: 1 }, 0);
-
     // Platform: dashboard entrance
     gsap.fromTo('#dash', { rotateX: 22, y: 80, scale: 0.9, opacity: 0.2 }, {
       rotateX: 0, y: 0, scale: 1, opacity: 1, ease: 'power2.out',
@@ -427,9 +413,6 @@
 
   /* ---- Tablet / mobile: simple scroll-linked reveals, no pinning ---- */
   mm.add('(max-width: 1080px)', () => {
-    principles.forEach((p, k) => ScrollTrigger.create({
-      trigger: p, start: 'top 80%', onEnter: () => p.classList.add('on'), onLeaveBack: () => p.classList.remove('on')
-    }));
     gsap.fromTo('#dash', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: '#dash', start: 'top 85%' } });
   });
 
